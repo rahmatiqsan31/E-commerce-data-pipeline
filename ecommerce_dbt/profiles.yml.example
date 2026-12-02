@@ -1,0 +1,12 @@
+ecommerce_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      port: 5432
+      user: postgres
+      password: isi_password_kamu
+      dbname: ecommerce_dw
+      schema: analytics
+      threads: 2

@@ -1,0 +1,7 @@
+pandas==3.1.1
+SQLAlchemy==2.1.8
+psycopg2-binary==2.9.13
+python-dotenv==1.2.4
+dbt-core==1.12.7
+dbt-postgres==1.11.0
+prefect==3.9.5
